@@ -1,61 +1,62 @@
-<h1 align="center">Привет! Меня зовут Ник&nbsp;👋</h1>
+<h1 align="center">Привет! Меня зовут Ник 👋</h1>
 
 <p align="center">
-  Я&nbsp;Python‑разработчик, увлечённый AI, Django, FastAPI и&nbsp;всем, что связано с&nbsp;бэкендом, автоматизацией и&nbsp;современными технологиями.<br>
-  Постепенно прокачиваю свои навыки и&nbsp;создаю проекты&nbsp;— от e‑commerce до API‑сервисов.
+  <b>Python-разработчик (Middle) · Backend · AI</b><br>
+  Проектирую и запускаю backend-сервисы на Django и FastAPI: от e-commerce до API-платформ.<br>
+  Пишу тесты, контейнеризирую, настраиваю CI/CD — довожу проекты до продакшена.
 </p>
 
 ---
 
-### 🧠 Немного обо мне
+### 🧠 Обо мне
 
-- 🔭 Сейчас работаю над собственным e‑commerce‑проектом и пишу плагины для Webasyst  
-- 🌱 Изучаю Django REST Framework, FastAPI, Pytest/Unittest, Docker Compose  
-- 👀 Интересуюсь кибербезопасностью, блокчейном и инфраструктурой  
-- 🎯 Цель — стать сильным backend‑разработчиком и внести вклад в IT‑сообщество  
-
----
-
-### :hammer_and_wrench: Мой стек
-![](https://img.shields.io/badge/Python_3-4584b6)
-
-![](https://img.shields.io/badge/Django-092e20)
-![](https://img.shields.io/badge/FastAPI-009485)
-
-![](https://img.shields.io/badge/Django_REST_Framework-333333)
-![](https://img.shields.io/badge/python-telegram-bot-4584b6)
-![](https://img.shields.io/badge/pydantic-e92063)
-![](https://img.shields.io/badge/unittest-4584b6)
-![](https://img.shields.io/badge/pytest-4584b6)
-![](https://img.shields.io/badge/Celery-B0CB65)
-
-![](https://img.shields.io/badge/PostgreSQL-3E6389)
-![](https://img.shields.io/badge/SQLite-143753)
-
-![](https://img.shields.io/badge/Gunicorn-5D9550)
-![](https://img.shields.io/badge/Docker-0db7ed)
-![](https://img.shields.io/badge/Docker_Compose-0db7ed)
-![](https://img.shields.io/badge/Kubernetes-3F69D7)
-![](https://img.shields.io/badge/Nginx-3F8F42)
-
-![](https://img.shields.io/badge/Kafka-201D1E)
-![](https://img.shields.io/badge/Redis-B6392A)
-![](https://img.shields.io/badge/RabbitMQ-4584b6)
-
-![](https://img.shields.io/badge/Postman-ef5b25)
-![](https://img.shields.io/badge/Git-D7593D)
-![](https://img.shields.io/badge/GitHub_Actions-4078c0)
-![](https://img.shields.io/badge/Swagger-73942B)
+- 🔭 Веду собственный e-commerce-проект: Django + DRF + PostgreSQL + Celery + Redis, деплой через Docker Compose и Nginx
+- ⚙️ Разрабатываю плагины для Webasyst (PHP), автоматизирую интеграции и бизнес-процессы
+- 🌱 Углубляюсь в FastAPI, Pytest, Kafka/RabbitMQ и Kubernetes — строю отказоустойчивые сервисы
+- 🎯 Открыт к позиции **Middle Python Backend Developer** (удалёнка / гибрид / офис)
+- 💬 Интересуюсь кибербезопасностью и инфраструктурой — пишу чистый и безопасный код
 
 ---
 
-### 📫 Как связаться?
+### 🛠 Мой стек
 
-- **Telegram:** [@nikkurkov](https://t.me/nikkur)  
+**Языки и фреймворки**  
+![](https://img.shields.io/badge/Python_3-4584b6) ![](https://img.shields.io/badge/Django-092e20) ![](https://img.shields.io/badge/FastAPI-009485) ![](https://img.shields.io/badge/Django_REST_Framework-333333) ![](https://img.shields.io/badge/pydantic-e92063) ![](https://img.shields.io/badge/python--telegram--bot-4584b6)
+
+**Тестирование и фоновые задачи**  
+![](https://img.shields.io/badge/pytest-4584b6) ![](https://img.shields.io/badge/unittest-4584b6) ![](https://img.shields.io/badge/Celery-B0CB65)
+
+**Базы данных**  
+![](https://img.shields.io/badge/PostgreSQL-3E6389) ![](https://img.shields.io/badge/SQLite-143753)
+
+**Инфраструктура и DevOps**  
+![](https://img.shields.io/badge/Docker-0db7ed) ![](https://img.shields.io/badge/Docker_Compose-0db7ed) ![](https://img.shields.io/badge/Kubernetes-3F69D7) ![](https://img.shields.io/badge/Nginx-3F8F42) ![](https://img.shields.io/badge/Gunicorn-5D9550) ![](https://img.shields.io/badge/GitHub_Actions-4078c0)
+
+**Брокеры и кэш**  
+![](https://img.shields.io/badge/Kafka-201D1E) ![](https://img.shields.io/badge/Redis-B6392A) ![](https://img.shields.io/badge/RabbitMQ-4584b6)
+
+**Инструменты**  
+![](https://img.shields.io/badge/Git-D7593D) ![](https://img.shields.io/badge/Postman-ef5b25) ![](https://img.shields.io/badge/Swagger-73942B)
+
+---
+
+### 📌 Что я умею
+
+- Проектировать REST API на DRF/FastAPI: аутентификация, права, пагинация, версионирование
+- Писать тесты (pytest/unittest) и настраивать CI через GitHub Actions
+- Работать с Celery + Redis/RabbitMQ: фоновые задачи, периодические джобы, очереди
+- Контейнеризировать приложения: Dockerfile, docker-compose, деплой за Nginx + Gunicorn
+- Интегрировать сторонние API и платёжные системы в e-commerce
+
+---
+
+### 📫 Связаться со мной
+
+- **Telegram:** [@nikkur](https://t.me/nikkur)  
 - **Email:** nikkurkov@gmail.com  
 
 ---
 
 <p align="center">
-  <em>Спасибо, что заглянули!</em>
+  <em>Открыт к предложениям — отвечу в течение дня.</em>
 </p>
